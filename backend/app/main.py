@@ -11,7 +11,17 @@ from app.services.export_reader import MAX_UPLOAD_BYTES, read_export
 from app.services.formulas import analyze
 
 app = FastAPI(title="Spotify Wrapped Compare API", version="0.2.0")
-allowed_origins = os.getenv("CORS_ORIGINS", "http://localhost:5173,http://127.0.0.1:5173").split(",")
+allowed_origins = [
+    origin.strip()
+    for origin in os.getenv(
+        "CORS_ORIGINS",
+        "http://localhost:5173,http://127.0.0.1:5173",
+    ).split(",")
+    if origin.strip()
+]
+# Allow the deployed frontend even if the Render environment variable is missing
+# or was entered with surrounding whitespace.
+allowed_origins.append("https://spotify-new-wrapped-app-yj9e.vercel.app")
 app.add_middleware(CORSMiddleware, allow_origins=allowed_origins,
                    allow_credentials=False, allow_methods=["GET", "POST"], allow_headers=["*"])
 
