@@ -1,0 +1,42 @@
+{
+  "yearlyMetrics": {
+    "totalMsListened": 607560000
+  },
+  "topArtists": {
+    "topArtistUris": [
+      "spotify:artist:f2026a0000000000000001",
+      "spotify:artist:f2026a0000000000000002",
+      "spotify:artist:f2026a0000000000000003",
+      "spotify:artist:f2026a0000000000000004",
+      "spotify:artist:f2026a0000000000000005"
+    ]
+  },
+  "topTracks": {
+    "topTracks": [
+      {
+        "trackUri": "spotify:track:f2026t0000000000000001"
+      },
+      {
+        "trackUri": "spotify:track:f2026t0000000000000002"
+      },
+      {
+        "trackUri": "spotify:track:f2026t0000000000000003"
+      },
+      {
+        "trackUri": "spotify:track:f2026t0000000000000004"
+      },
+      {
+        "trackUri": "spotify:track:f2026t0000000000000005"
+      }
+    ]
+  },
+  "topAlbums": {
+    "topAlbums": [
+      "spotify:album:f2026a0000000000000001",
+      "spotify:album:f2026a0000000000000002",
+      "spotify:album:f2026a0000000000000003",
+      "spotify:album:f2026a0000000000000004",
+      "spotify:album:f2026a0000000000000005"
+    ]
+  }
+}
