@@ -23,7 +23,7 @@ function CompareSection({ title, explanation, data }: {
   return <section className="result-section">
     <div className="section-title"><span className="eyebrow">COMPARISON</span><h2>{title}</h2></div>
     <p className="comparison-explanation">{explanation}</p>
-    <div className="rank-board"><RankColumn title="Spotify Wrapped" items={data.wrapped}/><RankColumn title="Proposed-Wrapped" items={data.proposed}/></div>
+    <div className="rank-board"><RankColumn title="Spotify Wrapped" items={data.wrapped}/><RankColumn title="Balanced-Wrapped" items={data.proposed}/></div>
   </section>;
 }
 
@@ -56,7 +56,7 @@ export default function App() {
     <header className="hero">
       <p className="eyebrow">A LISTENING RECAP, YOUR WAY</p>
       <h1>What did Wrapped see?<br/><em>What else could it say?</em></h1>
-      <p className="lede">Compare Spotify’s rankings with Proposed-Wrapped, a transparent formula that balances qualifying plays with listening time.</p>
+      <p className="lede">Compare Spotify’s rankings with Balanced-Wrapped, a transparent formula that balances qualifying plays with listening time.</p>
     </header>
 
     <section className="steps">
@@ -82,7 +82,7 @@ export default function App() {
     </section>
 
     {result && <section className="results">
-      <div className="results-heading"><p className="eyebrow">YOUR RESULTS · {result.window}</p><h2>Wrapped beside Proposed-Wrapped</h2></div>
+      <div className="results-heading"><p className="eyebrow">YOUR RESULTS · {result.window}</p><h2>Wrapped beside Balanced-Wrapped</h2></div>
       <CompareSection title="Minutes listened" data={result.minutes}
         explanation="Our version adds up listening time from plays that last at least 3 seconds. This leaves out very brief taps when you are skipping through songs. Spotify’s Wrapped total is shown as reported."/>
       <CompareSection title="Top artists" data={result.artists}
@@ -93,6 +93,6 @@ export default function App() {
         explanation="Our version counts album listening time from plays lasting at least 15 seconds. To qualify, an album needs at least 7 different tracks in your history and at least 5 different tracks with a play longer than 30 seconds. We chose five because we assume a typical album has about seven tracks, which gives musicals with longer tracklists a fair chance. Qualifying albums are ranked using an even mix of listening time and the number of tracks heard. We match played songs to albums in your library, so some tracks may be missing."/>
       <ul className="notes">{result.notes.map((note) => <li key={note}>{note}</li>)}</ul>
     </section>}
-    <footer><span>Spotify Wrapped Compare · Prototype</span><span>Your export stays in this request and is not saved by the API.</span></footer>
+    <footer><span>Balanced-Wrapped · Spotify Wrapped Compare</span><span>Your export stays in this request and is not saved by the API.</span></footer>
   </main>;
 }
